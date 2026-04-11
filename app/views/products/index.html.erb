@@ -1,0 +1,22 @@
+<h1>Lista de Produtos</h1>
+<div>
+    <table>
+        <tr>
+            <th>Nome</th>
+            <th>Quantidade</th>
+            <th>Preço</th>
+            <th>Total</th>
+        </tr>
+
+        <% @products.each do |product| %>
+        <tr>
+            <td> <%= product.name %> </td>
+            <td> <%= product.quantity %> </td>
+            <td> R$ <%= product.price %> </td>
+            <td> R$ <%= product.quantity * product.price %></td>
+        </tr>
+        
+        <% end %>
+        
+    </table>
+</div>
